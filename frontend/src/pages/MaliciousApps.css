@@ -1,0 +1,1232 @@
+.malware-page {
+  overflow: hidden;
+  background: #FAFAF6;
+  color: #263B40;
+}
+
+.malware-container {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+}
+
+.malware-page a {
+  text-decoration: none;
+}
+
+.malware-hero {
+  position: relative;
+  padding: 95px 0 105px;
+  background: linear-gradient(120deg, #F0FCF8 0%, #F4FAFF 55%, #FFF6F0 100%);
+}
+
+.malware-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 65px;
+  position: relative;
+  z-index: 1;
+}
+
+.malware-decoration {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.malware-decoration-one {
+  width: 320px;
+  height: 320px;
+  background: #A8E6CF;
+  opacity: 0.2;
+  top: -150px;
+  right: 10%;
+  filter: blur(2px);
+}
+
+.malware-decoration-two {
+  width: 250px;
+  height: 250px;
+  background: #C5B8F5;
+  opacity: 0.2;
+  bottom: -120px;
+  left: -80px;
+  filter: blur(2px);
+}
+
+.malware-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 30px;
+  background: white;
+  color: #087F68;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  box-shadow: 0 5px 20px #087f6812;
+}
+
+.malware-badge > span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00B8B0;
+  box-shadow: 0 0 0 4px #00b8b01c;
+}
+
+.malware-hero-content h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(42px, 5vw, 65px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 27px 0 22px;
+  color: #203C3C;
+}
+
+.malware-hero-content h1 span,
+.malware-section-heading h2 span,
+.malware-apk-grid h2 span,
+.malware-scenario-content h2 span {
+  background: linear-gradient(100deg, #00AFA6, #087F68, #4169E1);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.malware-hero-content > p {
+  max-width: 520px;
+  font-size: 16px;
+  line-height: 1.85;
+  color: #667B7D;
+  margin-bottom: 30px;
+}
+
+.malware-primary-button {
+  display: inline-block;
+  padding: 15px 23px;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #00B8B0, #087F68);
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 9px 24px #00b8b02b;
+  transition: 0.25s ease;
+}
+
+.malware-primary-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 13px 28px #00b8b044;
+}
+
+.malware-hero-note {
+  margin-top: 25px;
+  color: #65817C;
+  font-size: 13px;
+}
+
+.malware-visual {
+  min-height: 430px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.malware-visual-glow {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: linear-gradient(140deg, #A8E6CF, #A7D8FF, #F5A9B8);
+  opacity: 0.45;
+  filter: blur(40px);
+}
+
+.malware-phone-card {
+  width: 285px;
+  padding: 15px;
+  border-radius: 30px;
+  background: #FFFFFF;
+  position: relative;
+  z-index: 1;
+  border: 1px solid #FFFFFF;
+  box-shadow: 0 25px 65px #285c5320;
+}
+
+.phone-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  color: #728C83;
+  padding: 8px 7px 15px;
+}
+
+.phone-status {
+  color: #087F68;
+}
+
+.phone-screen {
+  padding: 17px 12px;
+  border-radius: 19px;
+  background: linear-gradient(145deg, #F0FBF6, #EFF7FF);
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.app-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: white;
+  font-size: 20px;
+}
+
+.app-icon-green {
+  background: linear-gradient(135deg, #00B8B0, #087F68);
+}
+
+.app-icon-blue {
+  background: linear-gradient(135deg, #A7D8FF, #4169E1);
+}
+
+.app-icon-orange {
+  background: linear-gradient(135deg, #FF9F68, #FF6B61);
+}
+
+.app-icon-purple {
+  background: linear-gradient(135deg, #C5B8F5, #9879D6);
+}
+
+.suspicious-app {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 8px;
+  background: white;
+  border: 1px solid #FFE1D7;
+  border-radius: 11px;
+}
+
+.suspicious-app-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #FFF0EB;
+  color: #E16D5F;
+  font-weight: 900;
+  font-size: 18px;
+}
+
+.suspicious-app strong,
+.suspicious-app small {
+  display: block;
+}
+
+.suspicious-app strong {
+  font-size: 10px;
+  color: #38564C;
+}
+
+.suspicious-app small {
+  margin-top: 4px;
+  font-size: 8px;
+  color: #B77A6C;
+}
+
+.suspicious-alert {
+  margin-left: auto;
+  color: #FF6B61;
+  font-size: 15px;
+}
+
+.permission-preview {
+  margin-top: 17px;
+  padding: 13px;
+  border-radius: 11px;
+  background: white;
+}
+
+.permission-preview > span {
+  display: block;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  color: #00A99E;
+  margin-bottom: 10px;
+}
+
+.permission-preview > div {
+  padding: 7px 0;
+  border-bottom: 1px solid #F0F2EF;
+  color: #70827B;
+  font-size: 9px;
+}
+
+.permission-preview > div:last-child {
+  border-bottom: none;
+}
+
+.phone-bottom {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 14px;
+  color: #91A69C;
+  font-size: 15px;
+}
+
+.malware-floating-tag {
+  position: absolute;
+  right: -20px;
+  bottom: 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 12px 35px #285c5320;
+  z-index: 2;
+}
+
+.malware-floating-tag > span {
+  font-size: 25px;
+}
+
+.malware-floating-tag strong,
+.malware-floating-tag small {
+  display: block;
+}
+
+.malware-floating-tag strong {
+  font-size: 12px;
+  color: #294D46;
+}
+
+.malware-floating-tag small {
+  font-size: 10px;
+  margin-top: 4px;
+  color: #879B95;
+}
+
+.malware-fact-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 28px 5%;
+  background: white;
+  border-bottom: 1px solid #E9F0EB;
+}
+
+.malware-fact-strip > div {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border-right: 1px solid #E7EFEB;
+}
+
+.malware-fact-strip > div:last-child {
+  border: none;
+}
+
+.malware-fact-strip strong {
+  font-family: 'Outfit', sans-serif;
+  font-size: 24px;
+  color: #087F68;
+}
+
+.malware-fact-strip span {
+  color: #7A8B88;
+  font-size: 12px;
+}
+
+.malware-section {
+  padding: 100px 0;
+}
+
+.malware-section-heading {
+  text-align: center;
+  max-width: 740px;
+  margin: 0 auto 48px;
+}
+
+.malware-eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #00A99E;
+}
+
+.malware-section-heading h2,
+.malware-apk-grid h2,
+.malware-scenario-content h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(31px, 4vw, 43px);
+  line-height: 1.2;
+  color: #25413E;
+  margin: 15px 0;
+  letter-spacing: -1px;
+}
+
+.malware-section-heading > p {
+  color: #778A85;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.malware-explanation-card {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 30px;
+  background: linear-gradient(110deg, #E9FAF4, #EFF8FF);
+  border: 1px solid #D9F0E8;
+  border-radius: 20px;
+}
+
+.malware-explanation-icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  border-radius: 15px;
+  background: white;
+  color: #087F68;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+}
+
+.malware-explanation-card h3 {
+  font-family: 'Outfit', sans-serif;
+  color: #087F68;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.malware-explanation-card p {
+  color: #617C75;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.malware-types-heading {
+  margin-top: 100px;
+}
+
+.malware-types-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.malware-type-card {
+  padding: 26px;
+  border-radius: 17px;
+  background: white;
+  border: 1px solid #EAF0EC;
+  box-shadow: 0 10px 30px #244d3d08;
+  transition: 0.25s ease;
+}
+
+.malware-type-card:hover,
+.malware-sign-card:hover,
+.permission-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 35px #244d3d13;
+}
+
+.malware-type-icon {
+  display: grid;
+  place-items: center;
+  width: 49px;
+  height: 49px;
+  border-radius: 14px;
+  background: #EAF8F1;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.malware-type-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #294942;
+}
+
+.malware-type-card p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #82918D;
+}
+
+.malware-permission-section {
+  padding: 100px 0;
+  background: #F0F8F4;
+}
+
+.permission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.permission-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 22px;
+  border-radius: 16px;
+  background: white;
+  border: 1px solid #E6F0E9;
+  transition: 0.25s ease;
+}
+
+.permission-card > span {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #E8F8EF;
+  color: #087F68;
+  font-size: 22px;
+}
+
+.permission-card h3 {
+  font-family: 'Outfit', sans-serif;
+  color: #315149;
+  font-size: 17px;
+  margin-bottom: 7px;
+}
+
+.permission-card p {
+  color: #82918D;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.permission-reminder {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-top: 25px;
+  padding: 18px 22px;
+  border-radius: 13px;
+  background: #FFF9E9;
+  color: #89764B;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.permission-reminder > span {
+  color: #E0A846;
+  font-size: 21px;
+}
+
+.malware-apk-section {
+  padding: 100px 0;
+  background: linear-gradient(125deg, #FAFAF6, #EFF8FF);
+}
+
+.malware-apk-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.malware-apk-grid h2 {
+  max-width: 540px;
+}
+
+.malware-apk-grid > div:first-child > p {
+  color: #788A84;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.apk-warning-list {
+  display: grid;
+  gap: 13px;
+}
+
+.apk-warning-list > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #647B72;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.apk-warning-list span {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #DDF6E8;
+  color: #087F68;
+  font-weight: 800;
+}
+
+.apk-illustration {
+  min-height: 350px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.apk-file {
+  width: 245px;
+  padding: 30px 22px;
+  border-radius: 22px;
+  background: white;
+  box-shadow: 0 20px 50px #234b3d15;
+  border: 1px solid #EAF0EC;
+  text-align: center;
+}
+
+.apk-file-icon {
+  width: 85px;
+  height: 100px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: linear-gradient(140deg, #E8F8EF, #E4F2FF);
+  color: #087F68;
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  border: 2px dashed #87CBB1;
+}
+
+.apk-file strong,
+.apk-file small {
+  display: block;
+}
+
+.apk-file strong {
+  color: #3B5C50;
+  font-size: 13px;
+}
+
+.apk-file small {
+  color: #91A19A;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.apk-warning-label {
+  padding: 10px;
+  margin-top: 18px;
+  border-radius: 9px;
+  background: #FFF0EB;
+  color: #D16A5A;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+.apk-shield {
+  position: absolute;
+  right: 4%;
+  top: 13%;
+  display: grid;
+  place-items: center;
+  width: 75px;
+  height: 75px;
+  border-radius: 22px;
+  background: white;
+  font-size: 36px;
+  box-shadow: 0 12px 30px #234b3d12;
+}
+
+.apk-caption {
+  position: absolute;
+  bottom: 8%;
+  right: 2%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 8px 25px #234b3d10;
+}
+
+.apk-caption strong,
+.apk-caption span {
+  display: block;
+}
+
+.apk-caption strong {
+  color: #087F68;
+  font-size: 12px;
+}
+
+.apk-caption span {
+  color: #91A19A;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.malware-scenario-section {
+  padding: 100px 0;
+  background: white;
+}
+
+.malware-scenario-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.malware-scenario-content > p {
+  color: #7A8B86;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.malware-scenario-message {
+  margin-top: 28px;
+  padding: 24px;
+  max-width: 500px;
+  border-radius: 17px;
+  background: #FFF4EF;
+  border: 1px solid #FFE3D9;
+}
+
+.malware-scenario-message > span {
+  display: block;
+  color: #D46E5D;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 13px;
+}
+
+.malware-scenario-message p {
+  color: #8D6E65;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.scenario-link-warning {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 9px;
+  background: white;
+  color: #C76B59;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.malware-scenario-reveal {
+  padding: 35px;
+  border-radius: 23px;
+  background: linear-gradient(145deg, #EFFAF4, #F1F8FF);
+  border: 1px solid #E2F0E9;
+}
+
+.scenario-shield {
+  display: block;
+  font-size: 43px;
+  margin-bottom: 20px;
+}
+
+.malware-scenario-reveal h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 27px;
+  color: #087F68;
+  margin: 12px 0;
+}
+
+.malware-scenario-reveal > p {
+  color: #788A84;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.malware-scenario-tip {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 15px;
+  margin-top: 25px;
+  border-radius: 12px;
+  background: white;
+  color: #087F68;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.malware-warning-section {
+  padding: 100px 0;
+  background: #F0F8F4;
+}
+
+.malware-signs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.malware-sign-card {
+  padding: 25px;
+  background: white;
+  border-radius: 17px;
+  border: 1px solid #E5EFE8;
+  transition: 0.25s ease;
+}
+
+.malware-sign-card > span {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  font-size: 23px;
+  background: #FFF0EB;
+  margin-bottom: 18px;
+}
+
+.malware-sign-card h3 {
+  font-family: 'Outfit', sans-serif;
+  color: #315149;
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+
+.malware-sign-card p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #82918D;
+}
+
+.malware-response-section {
+  padding: 100px 0;
+  background: white;
+}
+
+.malware-response-list {
+  max-width: 850px;
+  margin: 0 auto;
+  display: grid;
+  gap: 15px;
+}
+
+.malware-response-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 21px;
+  border: 1px solid #EAF0EC;
+  border-radius: 15px;
+  background: #FCFEFC;
+}
+
+.malware-response-item > span {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: #E6F8F1;
+  color: #087F68;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+}
+
+.malware-response-item h3 {
+  font-family: 'Outfit', sans-serif;
+  color: #315149;
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.malware-response-item p {
+  color: #82918D;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.malware-quiz-section {
+  padding: 100px 0;
+  background: #F5FAF7;
+}
+
+.malware-quiz-card {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 35px;
+  border: 1px solid #E7EFEA;
+  border-radius: 23px;
+  background: #FCFEFC;
+  box-shadow: 0 15px 50px #234b3d0b;
+}
+
+.malware-quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.quiz-label {
+  color: #00A99E;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.malware-quiz-header h3 {
+  font-family: 'Outfit', sans-serif;
+  color: #294B42;
+  font-size: 23px;
+  margin-top: 8px;
+}
+
+.quiz-count {
+  color: #82928B;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.malware-progress-track {
+  height: 7px;
+  border-radius: 10px;
+  margin: 25px 0 35px;
+  background: #E9F0EC;
+  overflow: hidden;
+}
+
+.malware-progress-fill {
+  height: 100%;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #00B8B0, #087F68, #C5E86C);
+  transition: width 0.3s ease;
+}
+
+.malware-question {
+  padding: 25px 0;
+  border-bottom: 1px solid #EAF0EC;
+}
+
+.question-number {
+  color: #00A99E;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.malware-question h4 {
+  margin: 12px 0 18px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #345149;
+}
+
+.malware-options {
+  display: grid;
+  gap: 10px;
+}
+
+.malware-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 14px;
+  text-align: left;
+  border: 1px solid #E6EEEA;
+  border-radius: 11px;
+  background: white;
+  color: #637A71;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.malware-option:not(:disabled):hover {
+  border-color: #00B8B0;
+  background: #F1FBF7;
+}
+
+.malware-option:disabled {
+  cursor: default;
+}
+
+.option-letter {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  border-radius: 7px;
+  background: #EFF5F1;
+  color: #628176;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.malware-option-selected {
+  border-color: #00B8B0;
+  background: #E9FAF5;
+  color: #087F68;
+}
+
+.malware-option-correct {
+  border-color: #36AD7C;
+  background: #E8F8EF;
+  color: #087F68;
+}
+
+.malware-option-incorrect {
+  border-color: #FF8C7C;
+  background: #FFF0EC;
+  color: #BB5D52;
+}
+
+.malware-feedback {
+  margin-top: 13px;
+  padding: 13px 15px;
+  background: #EFF8F4;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.malware-feedback strong {
+  color: #087F68;
+}
+
+.malware-feedback p {
+  color: #728780;
+  margin-top: 5px;
+}
+
+.malware-submit-button {
+  border: none;
+  border-radius: 10px;
+  padding: 14px 23px;
+  margin-top: 25px;
+  background: linear-gradient(110deg, #00B8B0, #087F68);
+  color: white;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.malware-submit-button:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px #087f6829;
+}
+
+.malware-submit-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.malware-result {
+  text-align: center;
+  padding: 35px 10px 5px;
+}
+
+.result-score {
+  display: inline-grid;
+  place-items: center;
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  background: linear-gradient(140deg, #DDF8EB, #D8F1FF);
+  color: #087F68;
+  font-family: 'Outfit', sans-serif;
+  font-size: 29px;
+  font-weight: 800;
+}
+
+.malware-result h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 25px;
+  color: #294B42;
+  margin: 17px 0 8px;
+}
+
+.malware-result p {
+  color: #81918B;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.malware-final-section {
+  text-align: center;
+  padding: 85px 20px;
+  background: linear-gradient(120deg, #EAF9F1, #EDF7FF, #FFF6F0);
+}
+
+.malware-final-section h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(30px, 4vw, 43px);
+  color: #294B42;
+  margin: 15px 0;
+}
+
+.malware-final-section > div > p {
+  color: #81918B;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.malware-final-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.malware-final-actions a {
+  display: inline-block;
+  padding: 13px 19px;
+  border-radius: 10px;
+  background: white;
+  color: #087F68;
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 5px 18px #234b3d0b;
+  transition: 0.2s ease;
+}
+
+.malware-final-actions a:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 900px) {
+  .malware-hero-grid,
+  .malware-apk-grid,
+  .malware-scenario-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .malware-hero-grid {
+    gap: 35px;
+  }
+
+  .malware-visual {
+    min-height: 400px;
+  }
+
+  .malware-types-grid,
+  .malware-signs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .malware-floating-tag {
+    right: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .malware-hero {
+    padding: 65px 0;
+  }
+
+  .malware-hero-content h1 {
+    font-size: 43px;
+  }
+
+  .malware-visual {
+    min-height: 370px;
+  }
+
+  .malware-floating-tag {
+    right: -5px;
+    bottom: 0;
+  }
+
+  .malware-fact-strip {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .malware-fact-strip > div {
+    border-right: none;
+    border-bottom: 1px solid #E7EFEB;
+    padding-bottom: 15px;
+  }
+
+  .malware-fact-strip > div:last-child {
+    border: none;
+    padding-bottom: 0;
+  }
+
+  .malware-section,
+  .malware-permission-section,
+  .malware-apk-section,
+  .malware-scenario-section,
+  .malware-warning-section,
+  .malware-response-section,
+  .malware-quiz-section {
+    padding: 70px 0;
+  }
+
+  .malware-types-grid,
+  .malware-signs-grid,
+  .permission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .malware-explanation-card {
+    flex-direction: column;
+    padding: 23px;
+  }
+
+  .malware-quiz-card {
+    padding: 22px 16px;
+  }
+
+  .malware-quiz-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .malware-section-heading h2,
+  .malware-apk-grid h2,
+  .malware-scenario-content h2 {
+    font-size: 32px;
+  }
+
+  .apk-caption {
+    right: -5px;
+    bottom: 0;
+  }
+
+  .apk-shield {
+    right: 0;
+  }
+
+  .malware-final-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+}

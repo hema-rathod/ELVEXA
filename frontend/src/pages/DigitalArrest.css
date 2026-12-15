@@ -1,0 +1,1033 @@
+.arrest-page {
+  overflow: hidden;
+  background: #FAFAF6;
+  color: #263B40;
+}
+
+.arrest-container {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+}
+
+.arrest-page a {
+  text-decoration: none;
+}
+
+.arrest-hero {
+  position: relative;
+  padding: 95px 0 105px;
+  background: linear-gradient(120deg, #F0FCF8 0%, #F4FAFF 55%, #FFF6F0 100%);
+}
+
+.arrest-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 65px;
+  position: relative;
+  z-index: 1;
+}
+
+.arrest-hero-decoration {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.arrest-decoration-one {
+  width: 320px;
+  height: 320px;
+  background: #A8E6CF;
+  opacity: 0.18;
+  top: -150px;
+  right: 10%;
+}
+
+.arrest-decoration-two {
+  width: 250px;
+  height: 250px;
+  background: #A7D8FF;
+  opacity: 0.2;
+  bottom: -120px;
+  left: -80px;
+}
+
+.arrest-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 30px;
+  background: white;
+  color: #087F68;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  box-shadow: 0 5px 20px #087f6812;
+}
+
+.arrest-badge span,
+.call-indicator {
+  width: 8px;
+  height: 8px;
+  background: #00B8B0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #00b8b01c;
+}
+
+.arrest-hero-content h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(42px, 5vw, 65px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 27px 0 22px;
+  color: #203C3C;
+}
+
+.arrest-hero-content h1 span,
+.arrest-section-heading h2 span,
+.scenario-content h2 span,
+.arrest-safety-container h2 span {
+  background: linear-gradient(100deg, #00AFA6, #087F68, #4169E1);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.arrest-hero-content > p {
+  max-width: 520px;
+  font-size: 16px;
+  line-height: 1.85;
+  color: #667B7D;
+  margin-bottom: 30px;
+}
+
+.arrest-primary-button {
+  display: inline-block;
+  padding: 15px 23px;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #00B8B0, #087F68);
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 9px 24px #00b8b02b;
+  transition: 0.25s ease;
+}
+
+.arrest-primary-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 13px 28px #00b8b044;
+}
+
+.arrest-hero-note {
+  margin-top: 25px;
+  color: #65817C;
+  font-size: 13px;
+}
+
+.arrest-visual {
+  min-height: 410px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.arrest-visual-glow {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: linear-gradient(140deg, #A8E6CF, #A7D8FF, #F5A9B8);
+  opacity: 0.45;
+  filter: blur(40px);
+}
+
+.arrest-call-card {
+  width: min(390px, 100%);
+  padding: 25px;
+  border-radius: 24px;
+  background: #FFFFFF;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 25px 65px #285c5320;
+  border: 1px solid #ffffff;
+  text-align: center;
+}
+
+.arrest-call-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #79908D;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.call-warning {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  background: #FFF0EB;
+  color: #FF6B61;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.caller-icon {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  margin: 32px auto 18px;
+  display: grid;
+  place-items: center;
+  font-size: 43px;
+  color: #087F68;
+  background: linear-gradient(135deg, #D9F8EE, #D8EDFF);
+}
+
+.arrest-call-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 23px;
+  margin-bottom: 7px;
+  color: #25423F;
+}
+
+.arrest-call-card > p {
+  font-size: 12px;
+  color: #82928F;
+}
+
+.fake-call-message {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px;
+  margin-top: 24px;
+  text-align: left;
+  background: #FFF4EF;
+  border: 1px solid #FFE0D5;
+  border-radius: 12px;
+}
+
+.fake-call-message > span {
+  font-size: 23px;
+  color: #FF6B61;
+}
+
+.fake-call-message strong,
+.fake-call-message small {
+  display: block;
+}
+
+.fake-call-message strong {
+  font-size: 11px;
+  color: #D65E52;
+  letter-spacing: 0.7px;
+}
+
+.fake-call-message small {
+  margin-top: 5px;
+  font-size: 11px;
+  color: #917F7B;
+}
+
+.call-action-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #087F68;
+}
+
+.arrest-floating-tag {
+  position: absolute;
+  right: -20px;
+  bottom: 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 12px 35px #285c5320;
+  z-index: 2;
+}
+
+.arrest-floating-tag > span {
+  font-size: 25px;
+}
+
+.arrest-floating-tag strong,
+.arrest-floating-tag small {
+  display: block;
+}
+
+.arrest-floating-tag strong {
+  font-size: 12px;
+  color: #294D46;
+}
+
+.arrest-floating-tag small {
+  font-size: 10px;
+  margin-top: 4px;
+  color: #879B95;
+}
+
+.arrest-fact-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 28px 5%;
+  background: white;
+  border-bottom: 1px solid #E9F0EB;
+}
+
+.arrest-fact-strip > div {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border-right: 1px solid #E7EFEB;
+}
+
+.arrest-fact-strip > div:last-child {
+  border: none;
+}
+
+.arrest-fact-strip strong {
+  font-family: 'Outfit', sans-serif;
+  font-size: 24px;
+  color: #087F68;
+}
+
+.arrest-fact-strip span {
+  color: #7A8B88;
+  font-size: 12px;
+}
+
+.arrest-section {
+  padding: 100px 0;
+}
+
+.arrest-section-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 48px;
+}
+
+.arrest-eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #00A99E;
+}
+
+.arrest-section-heading h2,
+.scenario-content h2,
+.arrest-safety-container h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(31px, 4vw, 43px);
+  line-height: 1.2;
+  color: #25413E;
+  margin: 15px 0;
+  letter-spacing: -1px;
+}
+
+.arrest-section-heading > p {
+  color: #778A85;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.arrest-explanation-card {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 30px;
+  background: linear-gradient(110deg, #E9FAF4, #EFF8FF);
+  border: 1px solid #D9F0E8;
+  border-radius: 20px;
+}
+
+.explanation-icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  border-radius: 15px;
+  background: white;
+  color: #087F68;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+}
+
+.arrest-explanation-card h3 {
+  font-family: 'Outfit', sans-serif;
+  color: #087F68;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.arrest-explanation-card p {
+  color: #617C75;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.arrest-tactics-heading {
+  margin-top: 100px;
+}
+
+.arrest-stages {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.arrest-stage-card {
+  padding: 25px 21px;
+  border-radius: 17px;
+  background: white;
+  border: 1px solid #EAF0EC;
+  box-shadow: 0 10px 30px #244d3d08;
+  transition: 0.25s ease;
+}
+
+.arrest-stage-card:hover,
+.arrest-warning-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 35px #244d3d13;
+}
+
+.arrest-stage-number {
+  display: inline-grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+  background: #E6F8F1;
+  color: #087F68;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.arrest-stage-line {
+  height: 3px;
+  width: 35px;
+  margin: 23px 0;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #00B8B0, #C5E86C);
+}
+
+.arrest-stage-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 17px;
+  margin-bottom: 10px;
+  color: #294942;
+}
+
+.arrest-stage-card p,
+.arrest-warning-card p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #82918D;
+}
+
+.arrest-warning-section {
+  padding: 100px 0;
+  background: #F0F8F4;
+}
+
+.arrest-warning-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.arrest-warning-card {
+  padding: 25px;
+  background: white;
+  border-radius: 17px;
+  border: 1px solid #E5EFE8;
+  transition: 0.25s ease;
+}
+
+.warning-icon {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  font-size: 23px;
+  background: #FFF0EB;
+  color: #F07864;
+  margin-bottom: 18px;
+}
+
+.arrest-warning-card h3 {
+  font-family: 'Outfit', sans-serif;
+  color: #315149;
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+
+.arrest-scenario-section {
+  padding: 100px 0;
+  background: linear-gradient(125deg, #FAFAF6, #EFF8FF);
+}
+
+.arrest-scenario-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.scenario-content h2 {
+  max-width: 480px;
+}
+
+.scenario-content > p {
+  color: #7A8B86;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.scenario-dialogue {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.scenario-message {
+  padding: 17px;
+  max-width: 90%;
+  border-radius: 14px;
+  font-size: 13px;
+  line-height: 1.7;
+  box-shadow: 0 5px 15px #234b3d08;
+}
+
+.scenario-message span {
+  display: block;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.scammer-message {
+  align-self: flex-start;
+  background: #FFF0EB;
+  color: #885C54;
+  border-bottom-left-radius: 3px;
+}
+
+.scammer-message span {
+  color: #D46E5D;
+}
+
+.victim-message {
+  align-self: flex-end;
+  background: #E5F8EF;
+  color: #44786A;
+  border-bottom-right-radius: 3px;
+}
+
+.victim-message span {
+  color: #087F68;
+}
+
+.scenario-reveal {
+  padding: 35px;
+  border-radius: 23px;
+  background: white;
+  border: 1px solid #E5EFE9;
+  box-shadow: 0 20px 50px #244d3d0d;
+}
+
+.scenario-shield {
+  display: block;
+  font-size: 45px;
+  margin-bottom: 22px;
+}
+
+.scenario-reveal h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 27px;
+  color: #087F68;
+  margin: 12px 0;
+}
+
+.scenario-reveal > p {
+  color: #788A84;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.scenario-reminder {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 15px;
+  margin-top: 25px;
+  border-radius: 12px;
+  background: #EAF8F1;
+  color: #087F68;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.arrest-quiz-section {
+  padding: 100px 0;
+  background: white;
+}
+
+.arrest-quiz-card {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 35px;
+  border: 1px solid #E7EFEA;
+  border-radius: 23px;
+  background: #FCFEFC;
+  box-shadow: 0 15px 50px #234b3d0b;
+}
+
+.arrest-quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.quiz-label {
+  color: #00A99E;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.arrest-quiz-header h3 {
+  font-family: 'Outfit', sans-serif;
+  color: #294B42;
+  font-size: 23px;
+  margin-top: 8px;
+}
+
+.quiz-count {
+  color: #82928B;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.arrest-progress-track {
+  height: 7px;
+  border-radius: 10px;
+  margin: 25px 0 35px;
+  background: #E9F0EC;
+  overflow: hidden;
+}
+
+.arrest-progress-fill {
+  height: 100%;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #00B8B0, #087F68, #C5E86C);
+  transition: width 0.3s ease;
+}
+
+.arrest-question {
+  padding: 25px 0;
+  border-bottom: 1px solid #EAF0EC;
+}
+
+.question-number {
+  color: #00A99E;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.arrest-question h4 {
+  margin: 12px 0 18px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #345149;
+}
+
+.arrest-options {
+  display: grid;
+  gap: 10px;
+}
+
+.arrest-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 14px;
+  text-align: left;
+  border: 1px solid #E6EEEA;
+  border-radius: 11px;
+  background: white;
+  color: #637A71;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.arrest-option:not(:disabled):hover {
+  border-color: #00B8B0;
+  background: #F1FBF7;
+}
+
+.arrest-option:disabled {
+  cursor: default;
+}
+
+.option-letter {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  border-radius: 7px;
+  background: #EFF5F1;
+  color: #628176;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.option-selected {
+  border-color: #00B8B0;
+  background: #E9FAF5;
+  color: #087F68;
+}
+
+.option-correct {
+  border-color: #36AD7C;
+  background: #E8F8EF;
+  color: #087F68;
+}
+
+.option-incorrect {
+  border-color: #FF8C7C;
+  background: #FFF0EC;
+  color: #BB5D52;
+}
+
+.arrest-feedback {
+  margin-top: 13px;
+  padding: 13px 15px;
+  background: #EFF8F4;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.arrest-feedback strong {
+  color: #087F68;
+}
+
+.arrest-feedback p {
+  color: #728780;
+  margin-top: 5px;
+}
+
+.arrest-submit-button {
+  border: none;
+  border-radius: 10px;
+  padding: 14px 23px;
+  margin-top: 25px;
+  background: linear-gradient(110deg, #00B8B0, #087F68);
+  color: white;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.arrest-submit-button:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px #087f6829;
+}
+
+.arrest-submit-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.arrest-result {
+  text-align: center;
+  padding: 35px 10px 5px;
+}
+
+.result-score {
+  display: inline-grid;
+  place-items: center;
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  background: linear-gradient(140deg, #DDF8EB, #D8F1FF);
+  color: #087F68;
+  font-family: 'Outfit', sans-serif;
+  font-size: 29px;
+  font-weight: 800;
+}
+
+.arrest-result h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 25px;
+  color: #294B42;
+  margin: 17px 0 8px;
+}
+
+.arrest-result p {
+  color: #81918B;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.arrest-safety-section {
+  padding: 90px 0;
+  background: linear-gradient(120deg, #EAF9F1, #EDF7FF);
+}
+
+.arrest-safety-container h2 {
+  max-width: 680px;
+  margin-bottom: 35px;
+}
+
+.arrest-safety-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.arrest-safety-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 16px;
+  border-radius: 12px;
+  background: #FFFFFFD9;
+  color: #59766C;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.arrest-safety-item span {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #DDF6E8;
+  color: #087F68;
+  font-weight: 800;
+}
+
+.arrest-report-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-top: 45px;
+  padding: 30px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px #244d3d0c;
+}
+
+.arrest-report-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+  color: #294B42;
+  margin: 9px 0;
+}
+
+.arrest-report-card p {
+  color: #80918A;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.report-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  flex-shrink: 0;
+}
+
+.report-phone,
+.report-portal {
+  padding: 13px 18px;
+  border-radius: 9px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 800;
+  transition: 0.2s ease;
+}
+
+.report-phone {
+  background: #087F68;
+  color: white;
+}
+
+.report-portal {
+  background: #EAF8F1;
+  color: #087F68;
+}
+
+.report-phone:hover,
+.report-portal:hover {
+  transform: translateY(-2px);
+}
+
+.arrest-finish {
+  text-align: center;
+  padding: 75px 20px;
+  background: white;
+}
+
+.arrest-finish > span {
+  font-size: 27px;
+  color: #00B8B0;
+}
+
+.arrest-finish h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(27px, 4vw, 38px);
+  color: #294B42;
+  margin: 15px 0;
+}
+
+.arrest-finish p {
+  color: #83938D;
+  font-size: 13px;
+  margin-bottom: 23px;
+}
+
+.arrest-finish a {
+  color: #087F68;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+@media (max-width: 900px) {
+  .arrest-hero-grid,
+  .arrest-scenario-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .arrest-hero-grid {
+    gap: 35px;
+  }
+
+  .arrest-visual {
+    min-height: 390px;
+  }
+
+  .arrest-stages {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .arrest-warning-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .arrest-floating-tag {
+    right: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .arrest-hero {
+    padding: 65px 0;
+  }
+
+  .arrest-hero-content h1 {
+    font-size: 43px;
+  }
+
+  .arrest-visual {
+    min-height: 350px;
+  }
+
+  .arrest-call-card {
+    padding: 20px;
+  }
+
+  .arrest-floating-tag {
+    right: -5px;
+    bottom: 0;
+  }
+
+  .arrest-fact-strip {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .arrest-fact-strip > div {
+    border-right: none;
+    border-bottom: 1px solid #E7EFEB;
+    padding-bottom: 15px;
+  }
+
+  .arrest-fact-strip > div:last-child {
+    border: none;
+    padding-bottom: 0;
+  }
+
+  .arrest-section,
+  .arrest-warning-section,
+  .arrest-scenario-section,
+  .arrest-quiz-section {
+    padding: 70px 0;
+  }
+
+  .arrest-stages,
+  .arrest-warning-grid,
+  .arrest-safety-list {
+    grid-template-columns: 1fr;
+  }
+
+  .arrest-explanation-card {
+    flex-direction: column;
+    padding: 23px;
+  }
+
+  .arrest-quiz-card {
+    padding: 22px 16px;
+  }
+
+  .arrest-quiz-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .arrest-report-card {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 23px;
+  }
+
+  .report-actions {
+    width: 100%;
+  }
+
+  .arrest-section-heading h2,
+  .scenario-content h2,
+  .arrest-safety-container h2 {
+    font-size: 32px;
+  }
+}

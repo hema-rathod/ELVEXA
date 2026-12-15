@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+/* =================================
+   ELVEXA — COLOUR UNIVERSE
+================================= */
+
+:root {
+  /* Primary Brand Colours */
+  --turquoise: #00B8B0;
+  --emerald: #087F68;
+  --cobalt: #4169E1;
+  --lime: #C5E86C;
+  --coral: #FF6B61;
+
+  /* Magical Accent Colours */
+  --aqua: #65DDE6;
+  --mint: #A8E6CF;
+  --sunset: #FF9F68;
+  --champagne: #E8C77B;
+  --lavender: #C5B8F5;
+  --rose: #F5A9B8;
+  --sky: #A7D8FF;
+
+  /* Background Colours */
+  --pearl: #FAFAF6;
+  --white: #FFFFFF;
+  --soft-mint: #F0FAF5;
+  --soft-blue: #F0F5FF;
+  --soft-coral: #FFF3F0;
+  --soft-lavender: #F6F3FF;
+
+  /* Text Colours */
+  --text-primary: #183B3A;
+  --text-secondary: #536B68;
+  --text-muted: #899A96;
+
+  /* Functional Colours */
+  --success: #087F68;
+  --warning: #E99A32;
+  --danger: #E65353;
+  --info: #4169E1;
+
+  /* Gradients */
+  --gradient-brand: linear-gradient(
+    135deg,
+    #00B8B0,
+    #087F68
+  );
+
+  --gradient-magic: linear-gradient(
+    135deg,
+    #65DDE6,
+    #A8E6CF,
+    #C5B8F5
+  );
+
+  --gradient-energy: linear-gradient(
+    135deg,
+    #4169E1,
+    #00B8B0,
+    #C5E86C
+  );
+
+  --gradient-sunset: linear-gradient(
+    135deg,
+    #FF9F68,
+    #FF6B61,
+    #F5A9B8
+  );
+
+  --gradient-luxury: linear-gradient(
+    135deg,
+    #E8C77B,
+    #FAFAF6
+  );
+
+  /* Typography */
+  --font-body: 'DM Sans', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-soft: 0 8px 30px rgba(24, 59, 58, 0.06);
+  --shadow-medium: 0 12px 35px rgba(24, 59, 58, 0.10);
+  --shadow-glow: 0 8px 30px rgba(0, 184, 176, 0.18);
+}
+
+/* =================================
+   GLOBAL RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background: var(--pearl);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* =================================
+   TYPOGRAPHY
+================================= */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+}
+
+p {
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =================================
+   MEDIA
+================================= */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =================================
+   SELECTION
+================================= */
+
+::selection {
+  background: var(--mint);
+  color: var(--text-primary);
+}
+
+/* =================================
+   SCROLLBAR
+================================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--pearl);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--turquoise);
+  border-radius: var(--radius-full);
+}
+
+/* =================================
+   GLOBAL TRANSITIONS
+================================= */
+
+button, a {
+  transition: all 0.25s ease;
+}
